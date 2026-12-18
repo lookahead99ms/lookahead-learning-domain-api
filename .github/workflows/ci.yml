@@ -136,7 +136,7 @@
         },
         {
           "name": "Analyze Java code without publishing source databases or SARIF",
-          "uses": "github/codeql-action/analyze@1c5b675653bb5c22dbe9b12b556ec555138e09fd",
+          "uses": "github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c",
           "with": {
             "output": ".codex-scratch/security/codeql",
             "upload": "never",
