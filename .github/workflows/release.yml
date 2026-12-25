@@ -326,7 +326,7 @@
         },
         {
           "name": "Use short-lived DEV OIDC credentials",
-          "uses": "aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd",
+          "uses": "aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739",
           "with": {
             "aws-region": "us-east-2",
             "role-to-assume": "${{ vars.DEV_PUBLISH_ROLE_ARN || 'arn:aws:iam::509614632283:role/lookahead-dev-deploy' }}",
